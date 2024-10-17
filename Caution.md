@@ -6,6 +6,4 @@
 [Docker Hub](https://hub.docker.com/r/playpauseandstop/docker-python)
 
 
-
-===
-^C
+---
